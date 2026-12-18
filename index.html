@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luu Tang Phuc Khang</title>
+<meta name="claude:search" content="Personal academic website of an interdisciplinary life science researcher and Ph.D. student at Purdue University. Visitors read a biography, research themes, education and research experience, and browse publications as illustrated cards with abstracts and publisher links, filtered by Life Sciences, Environmental Sciences, Plant Sciences and Education Sciences. The opening screen shows an animated zebrafish discharging electric arcs with a live membrane-potential trace. Trilingual (English, Vietnamese, Thai) in a gold, bronze and silver university style with subtle scroll animations.">
+<meta name="description" content="Luu Tang Phuc Khang — interdisciplinary life science researcher, Ph.D. student at Purdue University. Publications in aquaculture and animal sciences, environmental science, plant sciences and science education.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Noto+Sans:wght@400;500;600&family=Noto+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--crim:light-dark(#8a6a1f,#d4ae55);--crim-d:light-dark(#6b5118,#b8933c);--band:#5b4619;--band-d:#45350f;--gold:#d9b45a;--ink:light-dark(#1e1e1e,#ececec);--mute:light-dark(#595959,#aaa);
+--bg:light-dark(#ffffff,#131312);--alt:light-dark(#f2f2f0,#1c1c1a);--line:light-dark(#d9d8d3,#37362f);
+--link:light-dark(#7d5f17,#e0bd68);
+--serif:"Source Serif 4","Noto Serif Thai",Georgia,serif;--sans:"Noto Sans","Noto Sans Thai",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;margin:0;font-weight:700}
+a{color:var(--link)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+:focus-visible{outline:3px solid #e8a33d;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:var(--band);color:#fff;transition:box-shadow .3s}
+header.sh{box-shadow:0 4px 18px rgba(0,0,0,.25)}
+.bar{display:flex;align-items:center;gap:16px;min-height:64px}
+.brand{font-family:var(--serif);font-weight:700;font-size:20px;color:#fff;text-decoration:none;white-space:nowrap;margin-right:auto}
+nav.main{display:flex;gap:2px}
+nav.main a{color:#fff;text-decoration:none;font-size:15px;padding:10px 12px;position:relative}
+nav.main a::after{content:"";position:absolute;left:12px;right:12px;bottom:6px;height:2px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .3s}
+nav.main a:hover::after,nav.main a.on::after{transform:scaleX(1)}
+.lang{display:flex;border:1px solid rgba(255,255,255,.5)}
+.lang button{background:none;border:0;color:#fff;font:600 13px var(--sans);padding:0 10px;min-height:36px;min-width:40px;cursor:pointer;transition:background .2s}
+.lang button[aria-pressed=true]{background:var(--gold);color:#2b210a}
+.brand .short{display:none}
+@media(max-width:480px){.brand .full{display:none}.brand .short{display:inline}.bar{gap:10px}.lang button{min-width:36px;padding:0 6px}}
+.menu{display:none;background:none;border:0;color:#fff;min-width:44px;min-height:44px;font-size:22px;cursor:pointer}
+@media(max-width:940px){.menu{display:block}nav.main{position:absolute;top:64px;left:0;right:0;background:var(--band-d);flex-direction:column;padding:8px 16px 16px;display:none}nav.main.open{display:flex}nav.main a{padding:12px 4px}nav.main a::after{left:4px;right:auto;width:40px}}
+</style>
+<header id="top">
+ <div class="wrap bar">
+  <a class="brand" href="#home"><span class="full">Luu Tang Phuc Khang</span><span class="short">L.T.P. Khang</span></a>
+  <nav class="main" id="nav">
+   <a href="#about" data-i="nav_about">About</a>
+   <a href="#research" data-i="nav_research">Research</a>
+   <a href="#publications" data-i="nav_pubs">Publications</a>
+   <a href="#background" data-i="nav_bg">Background</a>
+   <a href="#contact" data-i="nav_contact">Contact</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+   <button data-l="en" aria-pressed="true">EN</button><button data-l="vi" aria-pressed="false">VI</button><button data-l="th" aria-pressed="false">TH</button>
+  </div>
+  <button class="menu" id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+ </div>
+</header>
+
+<style>
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(120% 90% at 72% 45%,#3b2f14 0%,#1d1709 55%,#0f0c05 100%)}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero>.wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px;align-items:center;min-height:min(640px,86vh);padding-block:clamp(40px,6vw,72px)}
+.eyebrow{font-size:15px;color:#e8cf8a;margin:0 0 14px}
+.hero h1{font-size:clamp(38px,6vw,64px);letter-spacing:-.01em;text-shadow:0 2px 24px rgba(0,0,0,.5)}
+.hero .tag{display:inline-block;margin:18px 0 0;padding:6px 16px;border:1.5px solid var(--gold);color:var(--gold);font:600 16px var(--sans);background:rgba(15,12,5,.4)}
+.hero p.intro{font-family:var(--serif);font-size:clamp(18px,1.9vw,21px);margin:20px 0 28px;color:#f1ead6;max-width:54ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;font:600 15px var(--sans);text-decoration:none;border:1.5px solid #e8cf8a;color:#fff;transition:background .25s,color .25s,box-shadow .25s}
+.btn{background:#fff;border-color:#fff;color:#2b210a}
+.btn.solid{background:var(--gold);border-color:var(--gold);color:#2b210a}
+.btn:hover,.btn.solid:hover{background:#ffe9a8;border-color:#ffe9a8;color:#2b210a;box-shadow:0 0 24px rgba(255,220,120,.55)}
+.fishbox{position:relative;width:100%;max-width:620px;justify-self:center}
+.fishbox svg{width:100%;height:auto;display:block;overflow:visible;filter:drop-shadow(0 10px 30px rgba(0,0,0,.45))}
+.stg{opacity:0;transform-box:view-box;transform-origin:300px 120px;transform:scale(.86);transition:opacity .8s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+.stg.on{opacity:1;transform:none}
+.stg.big{transform:scale(1.15)}.stg.big.on{transform:scale(1.4)}
+.stg.mid{transform:scale(1.05)}.stg.mid.on{transform:scale(1.3)}
+.chor{fill:rgba(255,255,255,.04);stroke:rgba(243,221,159,.55);stroke-width:1.5}
+.cell{fill:#fff1cf;animation:bio 1.6s ease-in-out infinite}
+@keyframes bio{0%,100%{fill:#fff1cf}50%{fill:#ffcf5c}}
+.bodyglow{animation:bio2 1.8s ease-in-out infinite}
+@keyframes bio2{0%,100%{filter:none}50%{filter:drop-shadow(0 0 8px rgba(255,214,110,.9))}}
+.wig{transform-box:fill-box;transform-origin:20% 50%;animation:wig 1.1s ease-in-out infinite}
+@keyframes wig{0%,100%{transform:skewY(-1.2deg)}50%{transform:skewY(1.4deg) translateX(-3px)}}
+.dev{margin:8px auto 0;max-width:520px}
+.track{position:relative;display:flex;justify-content:space-between;align-items:center;height:18px}
+.track::before{content:"";position:absolute;left:6px;right:6px;top:50%;height:2px;background:rgba(243,221,159,.25)}
+.prog{position:absolute;left:6px;top:50%;height:2px;margin-top:-1px;background:var(--gold);box-shadow:0 0 10px rgba(255,214,110,.8);transition:width .8s ease}
+.track i{position:relative;width:12px;height:12px;border-radius:50%;background:#1d1709;border:2px solid rgba(243,221,159,.5);transition:all .4s}
+.track i.done{background:var(--gold);border-color:var(--gold)}
+.track i.cur{transform:scale(1.35);box-shadow:0 0 0 5px rgba(217,180,90,.25),0 0 16px rgba(255,214,110,.9)}
+.stage{margin:10px 0 0;text-align:center;font:15px var(--sans);color:#f1ead6;min-height:24px}
+.stage b{font:700 18px var(--serif);color:#fff;margin-right:8px}
+.stage span{color:var(--gold);font-weight:600}
+.glowbody{opacity:0;transition:opacity .12s}
+.zap .glowbody{opacity:1}
+.stats{background:#0f0c05;color:#fff;border-top:1px solid rgba(217,180,90,.3);position:relative}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.stat{padding:22px 16px;border-left:1px solid rgba(217,180,90,.25)}
+.stat:first-child{border-left:0}
+.stat b{display:block;font:700 clamp(28px,4vw,40px)/1 var(--serif);color:var(--gold)}
+.stat span{font-size:14px;opacity:.85}
+@media(max-width:820px){.hero>.wrap{grid-template-columns:1fr;min-height:0}.fishbox{max-width:480px;order:-1}.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(3){border-left:0}}
+</style>
+<section class="hero" id="home">
+ <canvas id="fx" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div>
+   <p class="eyebrow rv" data-i="eyebrow">Purdue University · College of Veterinary Medicine</p>
+   <h1 class="rv">Luu Tang Phuc Khang</h1>
+   <span class="tag rv" data-i="tagline">Interdisciplinary Life Science Researcher</span>
+   <p class="intro rv" data-i="intro">Fish health and development — from multi-omics of fish immunity and disease resistance to zebrafish fin development and cancer genetics.</p>
+   <div class="cta rv">
+    <a class="btn solid" href="#publications" data-i="cta_pubs">View publications</a>
+    <a class="btn" href="https://scholar.google.com/citations?user=AZW6zz0AAAAJ&amp;hl=en">Google Scholar</a>
+   </div>
+  </div>
+  <div class="fishbox" id="fishbox" aria-hidden="true">
+   <svg viewBox="0 0 600 240" id="fish">
+    <defs>
+     <linearGradient id="fbody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8aa6"/><stop offset=".42" stop-color="#efe4bf"/><stop offset="1" stop-color="#faf5e4"/></linearGradient>
+     <linearGradient id="ffin" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3dd9f" stop-opacity=".8"/><stop offset="1" stop-color="#f3dd9f" stop-opacity=".22"/></linearGradient>
+     <clipPath id="bodyclip"><path id="fclip"/></clipPath>
+     <clipPath id="tailclip"><path id="ftclip"/></clipPath>
+     <clipPath id="analclip"><path id="faclip"/></clipPath>
+     <filter id="fg" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="9"/></filter>
+    </defs>
+    <defs><radialGradient id="yolk" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#f8e3a0"/><stop offset=".7" stop-color="#d9ac4a"/><stop offset="1" stop-color="#a87a25"/></radialGradient></defs>
+    <g class="stg big" data-s="0"><circle cx="300" cy="122" r="88" class="chor"/><circle cx="300" cy="134" r="56" fill="url(#yolk)"/><ellipse class="cell" cx="300" cy="84" rx="30" ry="19"/></g>
+    <g class="stg big" data-s="1"><circle cx="300" cy="122" r="88" class="chor"/><circle cx="300" cy="134" r="56" fill="url(#yolk)"/>
+     <circle class="cell" cx="276" cy="84" r="12"/><circle class="cell" cx="300" cy="80" r="12" style="animation-delay:.15s"/><circle class="cell" cx="324" cy="84" r="12" style="animation-delay:.3s"/><circle class="cell" cx="264" cy="92" r="10" style="animation-delay:.45s"/><circle class="cell" cx="336" cy="92" r="10" style="animation-delay:.6s"/><circle class="cell" cx="288" cy="66" r="11" style="animation-delay:.75s"/><circle class="cell" cx="312" cy="66" r="11" style="animation-delay:.9s"/><circle class="cell" cx="300" cy="94" r="9" style="animation-delay:1.05s"/></g>
+    <g class="stg big" data-s="2"><circle cx="300" cy="122" r="88" class="chor"/><circle cx="300" cy="134" r="56" fill="url(#yolk)"/><g id="blast"></g></g>
+    <g class="stg big" data-s="3"><circle cx="300" cy="122" r="88" class="chor"/><circle cx="300" cy="134" r="56" fill="url(#yolk)"/><path class="cell" d="M244 134 A56 56 0 0 1 356 134 L348 134 A48 48 0 0 0 252 134 Z"/><ellipse class="cell" cx="250" cy="118" rx="9" ry="17" style="animation-delay:.4s"/><g id="gast"></g></g>
+    <g class="stg big" data-s="4"><circle cx="300" cy="122" r="88" class="chor"/><circle cx="300" cy="134" r="50" fill="url(#yolk)"/>
+     <path d="M250 106 C258 66 340 60 362 100 C374 124 368 158 344 178" fill="none" stroke="#fff1cf" stroke-width="22" stroke-linecap="round" class="bodyglow"/>
+     <path d="M262 92 C280 70 336 66 356 100 C368 124 362 154 344 172" fill="none" stroke="#c9a24f" stroke-width="12" stroke-dasharray="2 7"/>
+     <circle cx="254" cy="100" r="8" fill="none" stroke="#8a6a1f" stroke-width="3"/><circle cx="254" cy="100" r="3.5" fill="#8a6a1f"/></g>
+    <g class="stg mid" data-s="5"><g class="wig">
+     <path d="M236 106 C300 98 380 106 430 114 L430 122 C380 128 300 136 236 132 Z" fill="#fff1cf" class="bodyglow"/>
+     <path d="M300 100 C360 96 410 104 442 110 L446 118 L442 128 C410 132 360 138 300 136" fill="rgba(255,241,207,.25)"/>
+     <ellipse cx="226" cy="118" rx="22" ry="16" fill="#fff1cf"/><ellipse cx="258" cy="134" rx="30" ry="15" fill="url(#yolk)"/>
+     <circle cx="222" cy="114" r="7.5" fill="#2a2416"/><g fill="#3a2f1a"><circle cx="280" cy="108" r="1.8"/><circle cx="300" cy="107" r="1.8"/><circle cx="320" cy="108" r="1.8"/><circle cx="340" cy="109" r="1.8"/><circle cx="360" cy="111" r="1.6"/><circle cx="290" cy="127" r="1.8"/><circle cx="315" cy="126" r="1.8"/><circle cx="340" cy="124" r="1.6"/><circle cx="365" cy="121" r="1.5"/></g></g></g>
+    <g class="stg mid" data-s="6"><g class="wig">
+     <path d="M216 110 C220 96 246 96 260 104 C320 100 390 106 440 114 L440 120 C390 126 320 132 260 130 C246 138 220 134 216 110 Z" fill="#fff1cf" class="bodyglow"/>
+     <path d="M270 100 C340 92 410 100 452 108 L458 117 L452 128 C410 134 340 140 290 134" fill="rgba(255,241,207,.22)"/>
+     <circle cx="230" cy="112" r="9" fill="#2a2416"/><ellipse cx="282" cy="114" rx="11" ry="6.5" fill="#d7d9de"/><ellipse cx="262" cy="125" rx="12" ry="5" fill="url(#yolk)"/>
+     <path d="M268 126 C300 128 330 126 350 122" stroke="#c9a24f" stroke-width="2" fill="none"/><g fill="#3a2f1a"><circle cx="300" cy="106" r="1.6"/><circle cx="330" cy="107" r="1.6"/><circle cx="360" cy="109" r="1.5"/><circle cx="390" cy="112" r="1.4"/></g></g></g>
+    <g class="stg mid" data-s="7"><g class="wig">
+     <path d="M394 110 L432 88 L422 118 L432 148 L394 128 Z" fill="url(#ffin)"/>
+     <path d="M188 120 C204 96 270 90 340 96 L396 110 L396 128 L340 142 C270 150 204 144 188 120 Z" fill="url(#fbody)" class="bodyglow"/>
+     <path d="M228 112 C290 104 350 108 394 116 M232 126 C290 124 350 124 394 122" stroke="#2b4c9b" stroke-width="4" fill="none" opacity=".75"/>
+     <path d="M280 96 C292 82 316 80 330 92 Z M290 142 C306 158 330 158 344 140 Z" fill="url(#ffin)"/>
+     <circle cx="206" cy="116" r="6" fill="#111"/><circle cx="204.5" cy="114.5" r="1.5" fill="#fff"/></g></g>
+    <g class="stg" data-s="8">
+    <g id="fishg">
+     <path id="fglow" class="glowbody" fill="#ffe08a" filter="url(#fg)"/>
+     <path id="ftail" fill="url(#ffin)"/>
+     <g clip-path="url(#tailclip)" fill="none" stroke-linecap="round" id="ftstripes"></g>
+     <path id="fdors" fill="url(#ffin)"/>
+     <path id="fanal" fill="url(#ffin)"/>
+     <g clip-path="url(#analclip)" fill="none" id="fastripes"></g>
+     <path id="fbodyp" fill="url(#fbody)"/>
+     <g clip-path="url(#bodyclip)" fill="none" stroke-linecap="round" id="fstripes"></g>
+     <path id="foutline" fill="none" stroke="#f3dd9f" stroke-width="1.4" opacity=".75"/>
+     <path id="fgill" fill="none" stroke="#c9b06a" stroke-width="2" opacity=".75"/>
+     <path id="fpec" fill="url(#ffin)"/>
+     <g id="feye"><circle r="9.5" fill="#d7d9de"/><circle r="6.2" fill="#111"/><circle cx="-2.4" cy="-2.4" r="1.9" fill="#fff"/></g>
+    </g>
+    </g>
+   </svg>
+   <div class="dev"><div class="track" id="track"><span class="prog" id="prog"></span></div></div>
+  </div>
+ </div>
+ <div class="stats"><div class="wrap" id="stats"></div></div>
+</section>
+
+<style>
+section.band{padding-block:clamp(56px,8vw,96px)}
+section.alt{background:var(--alt)}
+.sec-h{display:flex;align-items:baseline;gap:18px;margin-bottom:32px;flex-wrap:wrap}
+.sec-h h2{font-size:clamp(32px,4.4vw,46px)}
+.sec-h::after{content:"";flex:1 1 80px;height:1px;background:var(--line)}
+.about{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px}
+.about p{margin:0 0 1em;max-width:68ch;font-size:18px}
+.about p:first-child::first-letter{font:700 64px/.9 var(--serif);float:left;margin:6px 10px 0 0;color:var(--crim)}
+.facts{border-top:3px solid var(--crim);margin:0}
+.facts div{padding:14px 0;border-bottom:1px solid var(--line)}
+.facts dt{font-size:13px;color:var(--mute)}
+.facts dd{margin:2px 0 0;font-family:var(--serif);font-size:18px;font-weight:600}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about">
+ <div class="wrap">
+  <div class="sec-h rv"><h2 data-i="h_about">About</h2></div>
+  <div class="about">
+   <div class="rv" id="bio"></div>
+   <dl class="facts rv" id="facts"></dl>
+  </div>
+ </div>
+</section>
+
+<style>
+.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2px;background:var(--line);border:2px solid var(--line)}
+.area{background:var(--bg);padding:28px 24px 24px;position:relative;overflow:hidden;cursor:pointer;text-align:left;border:0;font:inherit;color:inherit;display:flex;flex-direction:column}
+.area::before{content:"";position:absolute;left:0;top:0;height:4px;width:0;background:var(--crim);transition:width .45s cubic-bezier(.2,.7,.2,1)}
+.area:hover::before,.area:focus-visible::before{width:100%}
+.area h3{font-size:23px;margin-bottom:12px}
+.area ul{margin:0;padding:0;list-style:none;color:var(--mute);font-size:15px}
+.area li{padding:5px 0 5px 16px;position:relative}
+.area li::before{content:"";position:absolute;left:0;top:14px;width:6px;height:6px;background:var(--crim)}
+.area .n{font:600 15px var(--sans);color:var(--crim);margin-top:auto;padding-top:16px;display:flex;align-items:center;gap:6px}
+.area .n i{font-style:normal;transition:transform .3s}
+.area:hover .n i{transform:translateX(5px)}
+.area svg{width:44px;height:44px;stroke:var(--crim);fill:none;stroke-width:1.6;margin-bottom:14px}
+</style>
+<section class="band alt" id="research">
+ <div class="wrap">
+  <div class="sec-h rv"><h2 data-i="h_research">Research themes</h2></div>
+  <div class="areas rv" id="areas"></div>
+ </div>
+</section>
+
+<style>
+.tabs{display:flex;gap:0;border-bottom:2px solid var(--line);margin-bottom:22px;overflow-x:auto;scrollbar-width:thin}
+.tab{flex:none;background:none;border:0;font:600 16px var(--sans);color:var(--mute);padding:14px 18px;min-height:48px;cursor:pointer;position:relative}
+.tab::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:3px;background:var(--crim);transform:scaleX(0);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.tab[aria-selected=true]{color:var(--ink)}
+.tab[aria-selected=true]::after{transform:scaleX(1)}
+.tab small{font-weight:500;color:var(--mute);margin-left:6px}
+.tools{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:10px;margin-bottom:10px}
+.tools input,.tools select{font:16px var(--sans);min-height:46px;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:0}
+.tools input:focus,.tools select:focus{border-color:var(--crim);outline:2px solid var(--crim);outline-offset:-1px}
+.count{color:var(--mute);font-size:14px;margin:4px 0 10px}
+.yr{font:700 30px var(--serif);color:var(--crim);margin:36px 0 4px;padding-bottom:6px;border-bottom:2px solid var(--crim)}
+.card{display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;padding:24px 0;border-bottom:1px solid var(--line);animation:fin .55s both}
+@keyframes fin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.cover{aspect-ratio:4/3;overflow:hidden;position:relative;background:var(--alt)}
+.cover svg,.cover img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.card:hover .cover svg,.card:hover .cover img{transform:scale(1.05)}
+.cover img{object-fit:contain;background:#fff;padding:6px}
+button.cover{border:1px solid var(--line);padding:0;cursor:zoom-in;display:block;width:100%}
+#lb{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);max-height:92vh}
+#lb::backdrop{background:rgba(20,16,8,.82)}
+#lb img{display:block;max-width:100%;max-height:84vh;background:#fff;padding:10px}
+#lb p{color:#fff;font:15px var(--sans);margin:10px 0 0}
+#lb button{position:absolute;top:8px;right:8px;min-width:44px;min-height:44px;border:0;background:#2b210a;color:#fff;font-size:22px;cursor:pointer}
+.lab{font:600 12.5px var(--sans);color:var(--crim);margin-bottom:6px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.lab .fa{background:var(--crim);color:light-dark(#fff,#1d1606);padding:1px 8px}
+.lab .vn{border:1px solid var(--line);color:var(--mute);padding:0 7px}
+.card h3{font:600 20px/1.3 var(--serif)}
+.card h3 a{color:var(--ink);text-decoration:none;background:linear-gradient(var(--crim),var(--crim)) 0 100%/0 1.5px no-repeat;transition:background-size .35s,color .2s}
+.card h3 a:hover{background-size:100% 1.5px;color:var(--crim)}
+.au{font-size:14.5px;color:var(--mute);margin-top:6px}
+.au b{color:var(--ink);font-weight:600}
+.ve{font-size:15px;margin-top:4px}
+.ve i{font-style:italic}
+.ve .c{color:var(--mute)}
+.abs{margin-top:12px;font-size:15.5px;line-height:1.6;max-width:78ch}
+.abs p{margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.abs.open p{display:block}
+.abs .none{color:var(--mute);font-style:italic}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.acts a,.acts button{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;font:600 14px var(--sans);border:1px solid var(--crim);color:var(--crim);background:none;text-decoration:none;cursor:pointer;transition:background .25s,color .25s}
+.acts a.pri{background:var(--crim);color:light-dark(#fff,#1d1606)}
+.acts a:hover,.acts button:hover{background:var(--crim-d);border-color:var(--crim-d);color:#fff}
+.more{display:block;margin:30px auto 0;min-height:48px;padding:0 28px;font:600 15px var(--sans);background:var(--crim);color:light-dark(#fff,#1d1606);border:0;cursor:pointer;transition:background .25s}
+.more:hover{background:var(--crim-d)}
+.upd{font-size:13px;color:var(--mute);margin-top:20px}
+@media(max-width:760px){.tools{grid-template-columns:1fr 1fr}.tools input{grid-column:1/-1}.card{grid-template-columns:1fr;gap:14px}.cover{aspect-ratio:16/7}}
+</style>
+<section class="band" id="publications">
+ <div class="wrap">
+  <div class="sec-h rv"><h2 data-i="h_pubs">Publications</h2></div>
+  <p class="rv" data-i="note" style="margin:-16px 0 22px;color:var(--mute)">Peer-reviewed articles in international indexed journals.</p>
+  <div class="tabs rv" id="tabs" role="tablist"></div>
+  <div class="tools rv">
+   <input id="q" type="search" data-ph="ph_search" placeholder="Search title, author, journal…" aria-label="Search publications">
+   <select id="yr" aria-label="Year"></select>
+   <select id="type" aria-label="Type"></select>
+   <select id="sort" aria-label="Sort"><option value="year" data-i="s_year">Newest first</option><option value="cite" data-i="s_cite">Most cited</option></select>
+  </div>
+  <div class="count" id="count" aria-live="polite"></div>
+  <div id="list"></div>
+  <button class="more" id="more" hidden></button>
+  <p class="upd" id="upd"></p>
+ </div>
+</section>
+
+<style>
+.bg2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px}
+.bg2 h3.sub{font-size:26px;margin-bottom:22px;color:var(--crim)}
+.tl{position:relative;margin-left:10px;padding-left:34px}
+.tl::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl .fill{position:absolute;left:0;top:6px;width:2px;height:0;background:var(--crim);transition:height 1.6s cubic-bezier(.2,.7,.2,1)}
+.tl.in .fill{height:calc(100% - 12px)}
+.st{position:relative;padding-bottom:32px}
+.st::before{content:"";position:absolute;left:-41px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--crim)}
+.st:first-of-type::before{background:var(--crim)}
+.st .when{font:600 13px var(--sans);color:var(--crim)}
+.st h4{font:700 21px/1.25 var(--serif);margin:2px 0}
+.st p{margin:2px 0 0;color:var(--mute);font-size:15.5px}
+.st .deg{color:var(--ink)}
+@media(max-width:820px){.bg2{grid-template-columns:1fr;gap:24px}}
+</style>
+<section class="band alt" id="background">
+ <div class="wrap">
+  <div class="sec-h rv"><h2 data-i="h_bg">Background</h2></div>
+  <div class="bg2">
+   <div><h3 class="sub rv" data-i="h_edu">Education</h3><div class="tl rv" id="edu"></div></div>
+   <div><h3 class="sub rv" data-i="h_exp">Research experience</h3><div class="tl rv" id="exp"></div></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.contact{background:#26231d;color:#eee}
+.contact .sec-h::after{background:#444}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.links a{display:flex;flex-direction:column;gap:4px;padding:22px;border:1px solid #444;color:#fff;text-decoration:none;transition:border-color .3s,transform .3s,background .3s}
+.links a:hover{border-color:var(--gold);background:#2a2720;transform:translateY(-3px)}
+.links b{font:700 20px var(--serif);color:var(--gold)}
+.links span{font-size:14px;color:#bbb;overflow-wrap:anywhere}
+footer{background:#111;color:#999;font-size:14px;padding:22px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:#ddd}
+</style>
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <div class="sec-h rv"><h2 data-i="h_contact">Contact &amp; profiles</h2></div>
+  <p class="rv" data-i="contact_p" style="max-width:62ch;margin:0 0 28px">For collaboration, please get in touch by email or through the profiles below.</p>
+  <div class="links rv">
+   <a href="mailto:luu36@purdue.edu"><b>Email</b><span>luu36@purdue.edu</span></a>
+   <a href="https://scholar.google.com/citations?user=AZW6zz0AAAAJ&amp;hl=en"><b>Google Scholar</b><span>AZW6zz0AAAAJ</span></a>
+   <a href="https://www.researchgate.net/profile/Khang-Luu-Tang-Phuc-2"><b>ResearchGate</b><span>Khang-Luu-Tang-Phuc-2</span></a>
+  </div>
+ </div>
+</section>
+<dialog id="lb"><button id="lbx" aria-label="Close">×</button><img id="lbi" alt=""><p id="lbc"></p></dialog>
+<footer><div class="wrap"><span>© <span id="y"></span> Luu Tang Phuc Khang</span><a href="#top" data-i="totop">Back to top ↑</a></div></footer>
+
+<script src="publications.js"></script>
+<script>
+{
+const CATS=["life","env","plant","edu"];
+const T={
+en:{nav_about:"About",nav_research:"Research",nav_pubs:"Publications",nav_bg:"Background",nav_contact:"Contact",
+eyebrow:"Purdue University · College of Veterinary Medicine",tagline:"Interdisciplinary Life Science Researcher",
+intro:"Fish health and development — from multi-omics of fish immunity and disease resistance to zebrafish fin development and cancer genetics.",cta_pubs:"View publications",
+st_c:"Citations",st_h:"h-index",st_i:"i10-index",st_p:"Journal articles",
+h_about:"About",bio:["Khang Luu is a Ph.D. student in the Department of Comparative Pathobiology at Purdue University. He holds a bachelor’s degree in biology education from Ho Chi Minh City University of Education in Vietnam and a master’s degree in animal science from Chiang Mai University in Thailand.","He has a long-standing research interest in fish health and development. During his master’s training, he applied an integrative multi-omics approach to fish immunity and disease resistance to elucidate the underlying molecular mechanisms. His current research focuses on zebrafish fin development and cancer genetics. Alongside this, he collaborates on environmental science, plant science and science education research."],
+facts:[["Current position","Ph.D. Student, Purdue University"],["Department","Comparative Pathobiology, College of Veterinary Medicine"],["Current focus","Zebrafish fin development and cancer genetics"],["Approach","Integrative multi-omics and data-driven research"]],
+h_research:"Research themes",see:n=>`${n} publications`,
+cats:{life:"Life Sciences",env:"Environmental Sciences",plant:"Plant Sciences",edu:"Education Sciences"},
+areas:{life:["Nutrition and host performance","Host–microbiome interactions","Molecular regulation of physiological responses","Functional microorganisms in feed and fermentation","Disease resistance and antiviral responses"],
+env:["Environmental quality and contaminant dynamics","Bioaccumulation and ecotoxicology","Environmental health risk assessment","Data-driven and machine-learning assessment"],
+plant:["Propagation and developmental regulation","Stress physiology and adaptation","Plant metabolites and essential oils","Experimental optimization and data-driven modeling"],
+edu:["Biological science education and knowledge transfer","STEM and inquiry-based learning","Competency assessment in primary science"]},
+h_pubs:"Publications",note:"Peer-reviewed articles in international indexed journals.",all:"All",ph_search:"Search title, author, journal…",s_year:"Newest first",s_cite:"Most cited",all_years:"All years",
+types:{all:"All papers",first:"First-author papers"},
+count:(n,t)=>`Showing ${n} of ${t}`,more:n=>`Show ${n} more`,cited:n=>`Cited ${n}×`,fa:"First author",vnl:"Vietnamese journal",chap:"Book chapter",
+read:"Read abstract",zoom:"Enlarge figure",less:"Show less",pub:"Publisher",noabs:"Abstract available on the publisher’s website.",
+upd:d=>`Publication list and citation metrics updated ${d} from Google Scholar.`,none:"No publications match these filters.",
+h_bg:"Background",h_edu:"Education",h_exp:"Research experience",
+edu:[["Ph.D. student","Purdue University","Department of Comparative Pathobiology, College of Veterinary Medicine · USA"],["M.Sc. in Animal Science","Chiang Mai University","Department of Animal and Aquatic Sciences, Faculty of Agriculture · Thailand"],["B.Sc. in Biology Education","Ho Chi Minh City University of Education","Faculty of Biology · Viet Nam"]],
+exp:[["2025","National Central University","Department of Life Science · Taoyuan, Taiwan"],["2022","Mie University","Faculty of Education · Tsu, Japan"],["2020–2021","Research Institute for Aquaculture No. 2","Ho Chi Minh City, Viet Nam"]],
+h_contact:"Contact & profiles",contact_p:"For collaboration, please get in touch by email or through the profiles below.",totop:"Back to top ↑"},
+
+vi:{nav_about:"Giới thiệu",nav_research:"Nghiên cứu",nav_pubs:"Công bố",nav_bg:"Quá trình",nav_contact:"Liên hệ",
+eyebrow:"Đại học Purdue · Trường Thú y",tagline:"Nhà nghiên cứu Khoa học Sự sống liên ngành",
+intro:"Sức khỏe và sự phát triển của cá — từ đa omics về miễn dịch và khả năng kháng bệnh đến sự phát triển vây cá ngựa vằn và di truyền học ung thư.",cta_pubs:"Xem công bố",
+st_c:"Trích dẫn",st_h:"Chỉ số h",st_i:"Chỉ số i10",st_p:"Bài báo quốc tế",
+h_about:"Giới thiệu",bio:["Lưu Tăng Phúc Khang là nghiên cứu sinh Tiến sĩ tại Bộ môn Bệnh học So sánh (Department of Comparative Pathobiology), Đại học Purdue. Anh tốt nghiệp Cử nhân Sư phạm Sinh học tại Trường Đại học Sư phạm Thành phố Hồ Chí Minh (Việt Nam) và Thạc sĩ Khoa học Động vật tại Đại học Chiang Mai (Thái Lan).","Anh có mối quan tâm lâu dài đến sức khỏe và sự phát triển của cá. Trong quá trình học thạc sĩ, anh áp dụng cách tiếp cận đa omics tích hợp để nghiên cứu miễn dịch và khả năng kháng bệnh ở cá, nhằm làm sáng tỏ các cơ chế phân tử. Hiện nay, nghiên cứu của anh tập trung vào sự phát triển vây cá ngựa vằn và di truyền học ung thư. Song song đó, anh hợp tác nghiên cứu trong các lĩnh vực khoa học môi trường, khoa học thực vật và giáo dục khoa học."],
+facts:[["Vị trí hiện tại","Nghiên cứu sinh Tiến sĩ, Đại học Purdue"],["Đơn vị","Bộ môn Bệnh học So sánh, Trường Thú y"],["Hướng hiện tại","Phát triển vây cá ngựa vằn và di truyền học ung thư"],["Cách tiếp cận","Đa omics tích hợp và nghiên cứu dựa trên dữ liệu"]],
+h_research:"Chủ đề nghiên cứu",see:n=>`${n} công bố`,
+cats:{life:"Khoa học Sự sống",env:"Khoa học Môi trường",plant:"Khoa học Thực vật",edu:"Khoa học Giáo dục"},
+areas:{life:["Dinh dưỡng và hiệu suất vật chủ","Tương tác vật chủ – hệ vi sinh vật","Điều hòa phân tử các phản ứng sinh lý","Vi sinh vật chức năng trong thức ăn và lên men","Khả năng kháng bệnh và phản ứng kháng virus"],
+env:["Chất lượng môi trường và động thái chất ô nhiễm","Tích lũy sinh học và độc chất học sinh thái","Đánh giá rủi ro sức khỏe môi trường","Đánh giá dựa trên dữ liệu và học máy"],
+plant:["Nhân giống và điều hòa phát triển","Sinh lý stress và thích nghi","Chất chuyển hóa và tinh dầu thực vật","Tối ưu hóa thực nghiệm và mô hình hóa dữ liệu"],
+edu:["Giáo dục khoa học sinh học và chuyển giao tri thức","Dạy học STEM và dạy học khám phá","Đánh giá năng lực trong môn Khoa học tiểu học"]},
+h_pubs:"Công bố khoa học",note:"Các bài báo bình duyệt trên tạp chí quốc tế có chỉ mục.",all:"Tất cả",ph_search:"Tìm theo tên bài, tác giả, tạp chí…",s_year:"Mới nhất",s_cite:"Trích dẫn nhiều nhất",all_years:"Tất cả các năm",
+types:{all:"Tất cả bài báo",first:"Bài tác giả chính"},
+count:(n,t)=>`Hiển thị ${n} / ${t}`,more:n=>`Xem thêm ${n} bài`,cited:n=>`${n} trích dẫn`,fa:"Tác giả chính",vnl:"Tạp chí trong nước",chap:"Chương sách",
+read:"Xem abstract",zoom:"Phóng to hình",less:"Thu gọn",pub:"Nhà xuất bản",noabs:"Abstract có trên trang của nhà xuất bản.",
+upd:d=>`Danh sách công bố và chỉ số trích dẫn cập nhật từ Google Scholar ngày ${d}.`,none:"Không có công bố nào phù hợp bộ lọc.",
+h_bg:"Quá trình học tập & nghiên cứu",h_edu:"Học vấn",h_exp:"Kinh nghiệm nghiên cứu",
+edu:[["Nghiên cứu sinh Tiến sĩ","Đại học Purdue","Bộ môn Bệnh học So sánh, Trường Thú y · Hoa Kỳ"],["Thạc sĩ Khoa học Động vật","Đại học Chiang Mai","Bộ môn Khoa học Động vật và Thủy sản, Khoa Nông nghiệp · Thái Lan"],["Cử nhân Sư phạm Sinh học","Trường Đại học Sư phạm TP. Hồ Chí Minh","Khoa Sinh học · Việt Nam"]],
+exp:[["2025","Đại học Trung ương Quốc gia (NCU)","Khoa Khoa học Sự sống · Đào Viên, Đài Loan"],["2022","Đại học Mie","Khoa Giáo dục · Tsu, Nhật Bản"],["2020–2021","Viện Nghiên cứu Nuôi trồng Thủy sản II","TP. Hồ Chí Minh, Việt Nam"]],
+h_contact:"Liên hệ & hồ sơ",contact_p:"Để hợp tác nghiên cứu, vui lòng liên hệ qua email hoặc các hồ sơ dưới đây.",totop:"Lên đầu trang ↑"},
+
+th:{nav_about:"เกี่ยวกับ",nav_research:"งานวิจัย",nav_pubs:"ผลงานตีพิมพ์",nav_bg:"ประวัติ",nav_contact:"ติดต่อ",
+eyebrow:"มหาวิทยาลัยเพอร์ดู · วิทยาลัยสัตวแพทยศาสตร์",tagline:"นักวิจัยวิทยาศาสตร์ชีวภาพแบบสหวิทยาการ",
+intro:"สุขภาพและพัฒนาการของปลา — ตั้งแต่มัลติโอมิกส์ของภูมิคุ้มกันและความต้านทานโรคในปลา ไปจนถึงพัฒนาการของครีบปลาม้าลายและพันธุศาสตร์มะเร็ง",cta_pubs:"ดูผลงานตีพิมพ์",
+st_c:"การอ้างอิง",st_h:"ดัชนี h",st_i:"ดัชนี i10",st_p:"บทความวารสาร",
+h_about:"เกี่ยวกับ",bio:["ลือ ตัง ฟุก ขาง (Khang Luu) เป็นนักศึกษาปริญญาเอก ภาควิชาพยาธิชีววิทยาเปรียบเทียบ (Department of Comparative Pathobiology) มหาวิทยาลัยเพอร์ดู สำเร็จการศึกษาระดับปริญญาตรีสาขาชีววิทยาศึกษาจากมหาวิทยาลัยครุศาสตร์นครโฮจิมินห์ ประเทศเวียดนาม และปริญญาโทสาขาสัตวศาสตร์จากมหาวิทยาลัยเชียงใหม่","เขาสนใจด้านสุขภาพและพัฒนาการของปลามาอย่างต่อเนื่อง ระหว่างศึกษาปริญญาโท เขาใช้แนวทางมัลติโอมิกส์แบบบูรณาการศึกษาภูมิคุ้มกันและความต้านทานโรคในปลาเพื่ออธิบายกลไกระดับโมเลกุล ปัจจุบันงานวิจัยของเขามุ่งเน้นพัฒนาการของครีบปลาม้าลายและพันธุศาสตร์มะเร็ง นอกจากนี้ยังร่วมวิจัยด้านวิทยาศาสตร์สิ่งแวดล้อม วิทยาศาสตร์พืช และวิทยาศาสตร์ศึกษา"],
+facts:[["ตำแหน่งปัจจุบัน","นักศึกษาปริญญาเอก มหาวิทยาลัยเพอร์ดู"],["ภาควิชา","พยาธิชีววิทยาเปรียบเทียบ วิทยาลัยสัตวแพทยศาสตร์"],["งานวิจัยปัจจุบัน","พัฒนาการของครีบปลาม้าลายและพันธุศาสตร์มะเร็ง"],["แนวทาง","มัลติโอมิกส์แบบบูรณาการและการวิเคราะห์ข้อมูล"]],
+h_research:"หัวข้อวิจัย",see:n=>`${n} ผลงาน`,
+cats:{life:"วิทยาศาสตร์ชีวภาพ",env:"วิทยาศาสตร์สิ่งแวดล้อม",plant:"วิทยาศาสตร์พืช",edu:"วิทยาศาสตร์ศึกษา"},
+areas:{life:["โภชนาการและสมรรถนะของโฮสต์","ปฏิสัมพันธ์ระหว่างโฮสต์กับจุลินทรีย์","การควบคุมระดับโมเลกุลของการตอบสนองทางสรีรวิทยา","จุลินทรีย์เชิงหน้าที่ในอาหารสัตว์และการหมัก","ความต้านทานโรคและการตอบสนองต่อไวรัส"],
+env:["คุณภาพสิ่งแวดล้อมและพลวัตของสารปนเปื้อน","การสะสมทางชีวภาพและพิษวิทยานิเวศ","การประเมินความเสี่ยงต่อสุขภาพจากสิ่งแวดล้อม","การประเมินด้วยข้อมูลและการเรียนรู้ของเครื่อง"],
+plant:["การขยายพันธุ์และการควบคุมการเจริญเติบโต","สรีรวิทยาความเครียดและการปรับตัว","สารเมแทบอไลต์และน้ำมันหอมระเหยจากพืช","การหาสภาวะที่เหมาะสมและการสร้างแบบจำลองข้อมูล"],
+edu:["การสอนชีววิทยาและการถ่ายทอดความรู้","การเรียนรู้แบบ STEM และแบบสืบเสาะ","การประเมินสมรรถนะวิทยาศาสตร์ระดับประถมศึกษา"]},
+h_pubs:"ผลงานตีพิมพ์",note:"บทความผ่านการประเมินโดยผู้ทรงคุณวุฒิในวารสารนานาชาติที่มีการจัดทำดัชนี",all:"ทั้งหมด",ph_search:"ค้นหาชื่อเรื่อง ผู้แต่ง วารสาร…",s_year:"ล่าสุดก่อน",s_cite:"อ้างอิงมากที่สุด",all_years:"ทุกปี",
+types:{all:"บทความทั้งหมด",first:"ผลงานผู้แต่งหลัก"},
+count:(n,t)=>`แสดง ${n} จาก ${t} รายการ`,more:n=>`แสดงเพิ่มอีก ${n} รายการ`,cited:n=>`อ้างอิง ${n} ครั้ง`,fa:"ผู้แต่งหลัก",vnl:"วารสารในเวียดนาม",chap:"บทในหนังสือ",
+read:"อ่านบทคัดย่อ",zoom:"ขยายภาพ",less:"ย่อ",pub:"สำนักพิมพ์",noabs:"อ่านบทคัดย่อได้ที่เว็บไซต์ของสำนักพิมพ์",
+upd:d=>`รายการผลงานและตัวชี้วัดการอ้างอิงปรับปรุงจาก Google Scholar เมื่อ ${d}`,none:"ไม่พบผลงานที่ตรงกับตัวกรอง",
+h_bg:"ประวัติการศึกษาและการวิจัย",h_edu:"การศึกษา",h_exp:"ประสบการณ์วิจัย",
+edu:[["นักศึกษาปริญญาเอก","มหาวิทยาลัยเพอร์ดู","ภาควิชาพยาธิชีววิทยาเปรียบเทียบ วิทยาลัยสัตวแพทยศาสตร์ · สหรัฐอเมริกา"],["ปริญญาโท สาขาสัตวศาสตร์","มหาวิทยาลัยเชียงใหม่","ภาควิชาวิทยาศาสตร์การสัตว์และสัตว์น้ำ คณะเกษตรศาสตร์ · ประเทศไทย"],["ปริญญาตรี สาขาชีววิทยาศึกษา","มหาวิทยาลัยครุศาสตร์นครโฮจิมินห์","คณะชีววิทยา · ประเทศเวียดนาม"]],
+exp:[["2025","มหาวิทยาลัยแห่งชาติเซ็นทรัล","ภาควิชาวิทยาศาสตร์ชีวภาพ · เถาหยวน ไต้หวัน"],["2022","มหาวิทยาลัยมิเอะ","คณะศึกษาศาสตร์ · สึ ประเทศญี่ปุ่น"],["2020–2021","สถาบันวิจัยการเพาะเลี้ยงสัตว์น้ำที่ 2","นครโฮจิมินห์ ประเทศเวียดนาม"]],
+h_contact:"ติดต่อและโปรไฟล์",contact_p:"หากสนใจความร่วมมือทางวิชาการ ติดต่อได้ทางอีเมลหรือโปรไฟล์ด้านล่าง",totop:"กลับขึ้นด้านบน ↑"}
+};
+const ICON={
+life:'<svg viewBox="0 0 44 44"><path d="M5 22c7-9 20-10 29-3l5-5v16l-5-5c-9 7-22 6-29-3z"/><circle cx="12" cy="21" r="1.3"/></svg>',
+env:'<svg viewBox="0 0 44 44"><path d="M22 5c8 10 12 16 12 22a12 12 0 0 1-24 0c0-6 4-12 12-22z"/><path d="M15 28a7 7 0 0 0 7 6"/></svg>',
+plant:'<svg viewBox="0 0 44 44"><path d="M22 40V18"/><path d="M22 24c-9 0-13-6-13-13 9 0 13 6 13 13zM22 20c0-8 4-12 13-12 0 8-4 12-13 12z"/></svg>',
+edu:'<svg viewBox="0 0 44 44"><path d="M4 16l18-9 18 9-18 9z"/><path d="M11 19v10c7 5 15 5 22 0V19M40 16v11"/></svg>'};
+
+/* generated cover art per paper (used when no image file is given) */
+function hash(s){let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0}
+function rnd(seed){return()=>((seed=Math.imul(seed^seed>>>15,2246822507)^Math.imul(seed^seed>>>13,3266489909))>>>0)/4294967296}
+const PAL={life:["#8a6a1f","#5b4619","#f3e2b3"],env:["#5d6670","#3d444c","#e3e7ea"],plant:["#77703a","#535024","#ece7c4"],edu:["#7a5232","#55361d","#f1dcc6"]};
+function cover(p){
+ const r=rnd(hash(p.title)),[a,b,l]=PAL[p.cat]||PAL.life;let s="";
+ if(p.cat==="life"){for(let i=0;i<5;i++){const y=30+r()*90,x=20+r()*200,k=.5+r()*.7;s+=`<g transform="translate(${x} ${y}) scale(${k})" opacity="${.25+r()*.5}"><path d="M-30 0C-20-14 10-16 26-6L38-14V14L26 6C10 16-20 14-30 0Z" fill="none" stroke="${l}" stroke-width="2"/></g>`}
+  for(let i=0;i<14;i++)s+=`<circle cx="${r()*320}" cy="${r()*240}" r="${2+r()*6}" fill="none" stroke="${l}" opacity=".35"/>`}
+ else if(p.cat==="env"){for(let i=0;i<9;i++){const y=40+i*22+r()*8,amp=6+r()*10;s+=`<path d="M0 ${y} Q40 ${y-amp} 80 ${y} T160 ${y} T240 ${y} T320 ${y}" fill="none" stroke="${l}" stroke-width="${1+r()*2}" opacity="${.25+r()*.5}"/>`}
+  for(let i=0;i<10;i++)s+=`<circle cx="${r()*320}" cy="${r()*240}" r="${1.5+r()*3}" fill="${l}" opacity=".5"/>`}
+ else if(p.cat==="plant"){for(let i=0;i<7;i++){const x=r()*320,y=r()*240,rot=r()*360,k=.6+r()*1.1;s+=`<g transform="translate(${x} ${y}) rotate(${rot}) scale(${k})" opacity="${.3+r()*.5}"><path d="M0 0C14-18 40-18 52 0C40 18 14 18 0 0Z" fill="none" stroke="${l}" stroke-width="2"/><path d="M0 0H50" stroke="${l}"/></g>`}}
+ else {for(let i=0;i<8;i++){const x=r()*300,y=r()*220,w=30+r()*60;s+=`<rect x="${x}" y="${y}" width="${w}" height="${w*.7}" fill="none" stroke="${l}" stroke-width="1.6" opacity="${.25+r()*.5}" transform="rotate(${r()*30-15} ${x} ${y})"/>`}}
+ const words=p.venue.replace(/\s*\(.*?\)\s*/g," ").split(/\s+/),lines=[""];
+ for(const w of words){const cur=lines[lines.length-1];if((cur+" "+w).trim().length>27&&cur){if(lines.length===2){lines[1]+="…";break}lines.push(w)}else lines[lines.length-1]=(cur+" "+w).trim()}
+ const tx=lines.map((t,i)=>`<tspan x="18" dy="${i?21:0}">${esc(t)}</tspan>`).join("");
+ return `<svg viewBox="0 0 320 240" role="img" aria-label="${esc(p.venue)}"><rect width="320" height="240" fill="${a}"/><rect y="150" width="320" height="90" fill="${b}"/>${s}<text x="18" y="${lines.length>1?180:192}" fill="#fff" font-family="Source Serif 4,Georgia,serif" font-size="18" font-weight="700">${tx}</text><text x="18" y="222" fill="#fff" opacity=".8" font-family="Noto Sans,sans-serif" font-size="13">${p.year||""}</text></svg>`;
+}
+
+const P=(window.PUBS||[]), META=window.PUB_META||{};
+let L="en",cat="all",shown=12;
+const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ME=/(Luu Tang Phuc Khang|L(u|ư)u T(a|ă)ng Ph(u|ú)c Khang|LTP Khang|Khang Luu Tang Phuc|T(a|ă)ng Ph(u|ú)c Khang Lu(u|ư)|L Tang Phuc Khang)/i;
+const N={};CATS.forEach(c=>N[c]=P.filter(p=>p.cat===c).length);
+
+function setLang(l){
+ L=l;const t=T[l];document.documentElement.lang=l;
+ document.querySelectorAll("[data-i]").forEach(e=>{const v=t[e.dataset.i];if(typeof v==="string")e.textContent=v});
+ document.querySelectorAll("[data-ph]").forEach(e=>e.placeholder=t[e.dataset.ph]);
+ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
+ $("#bio").innerHTML=t.bio.map(p=>`<p>${esc(p)}</p>`).join("");
+ $("#facts").innerHTML=t.facts.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("");
+ $("#areas").innerHTML=CATS.map(c=>`<button class="area" data-c="${c}">${ICON[c]}<h3>${esc(t.cats[c])}</h3><ul>${t.areas[c].map(x=>`<li>${esc(x)}</li>`).join("")}</ul><span class="n">${esc(t.see(N[c]))} <i>→</i></span></button>`).join("");
+ const m=META;$("#stats").innerHTML=[[m.citations,t.st_c],[m.h,t.st_h],[m.i10,t.st_i],[P.length,t.st_p]].map(([v,k])=>`<div class="stat"><b data-n="${+v||0}">${counted?+v||0:0}</b><span>${esc(k)}</span></div>`).join("");
+ if(!counted)countUp();
+ $("#tabs").innerHTML=[["all",t.all,P.length],...CATS.map(c=>[c,t.cats[c],N[c]])].map(([k,v,n])=>`<button class="tab" role="tab" data-c="${k}" aria-selected="${k===cat}">${esc(v)}<small>${n}</small></button>`).join("");
+ const ys=[...new Set(P.map(p=>p.year).filter(Boolean))].sort((a,b)=>b-a),cy=$("#yr").value,ct=$("#type").value||"all";
+ $("#yr").innerHTML=`<option value="">${esc(t.all_years)}</option>`+ys.map(y=>`<option${y==cy?" selected":""}>${y}</option>`).join("");
+ $("#type").innerHTML=Object.entries(t.types).map(([k,v])=>`<option value="${k}"${k===ct?" selected":""}>${esc(v)}</option>`).join("");
+ tl("#edu",t.edu,true);tl("#exp",t.exp,false);
+ if(m.updated)$("#upd").textContent=t.upd(new Date(m.updated+"T12:00:00").toLocaleDateString(l==="th"?"th-TH":l==="vi"?"vi-VN":"en-US",{year:"numeric",month:"long",day:"numeric"}));
+ render();try{localStorage.setItem("lang",l)}catch(e){}
+}
+function tl(sel,rows,deg){$(sel).innerHTML='<span class="fill"></span>'+rows.map(([w,h,p])=>`<div class="st"><div class="when">${esc(w)}</div><h4>${esc(h)}</h4><p${deg?' class="deg"':''}>${esc(p)}</p></div>`).join("")}
+let counted=false;
+function countUp(){
+ const els=document.querySelectorAll(".stat b");counted=true;
+ if(matchMedia("(prefers-reduced-motion:reduce)").matches){els.forEach(e=>e.textContent=e.dataset.n);return}
+ const t0=performance.now(),step=n=>{const k=Math.min(1,(n-t0)/1500),e=1-Math.pow(1-k,3);els.forEach(x=>x.textContent=Math.round(x.dataset.n*e));if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step);
+}
+function filtered(){
+ const q=$("#q").value.trim().toLowerCase(),y=$("#yr").value,ty=$("#type").value||"all";
+ let r=P.filter(p=>(cat==="all"||p.cat===cat)&&(ty==="all"||(ty==="first"?p.first:p.type===ty))&&(!y||String(p.year)===y)&&(!q||(p.title+" "+p.authors+" "+p.venue+" "+(p.abs||"")).toLowerCase().includes(q)));
+ return $("#sort").value==="cite"?[...r].sort((a,b)=>(b.cites||0)-(a.cites||0)||(b.year||0)-(a.year||0)):[...r].sort((a,b)=>(b.year||0)-(a.year||0)||(b.cites||0)-(a.cites||0));
+}
+const au=s=>esc(s).split(", ").map(n=>ME.test(n)?`<b>${n}</b>`:n).join(", ");
+function link(p){return p.doi?"https://doi.org/"+p.doi:(p.url||"https://scholar.google.com/scholar?q="+encodeURIComponent(p.title))}
+function card(p,i){
+ const t=T[L],u=esc(link(p)),id="a"+hash(p.title);
+ const img=p.img?`<img src="${esc(p.img)}" alt="" loading="lazy">`:cover(p);
+ const cv=p.img?`<button class="cover" data-img="${esc(p.img)}" data-cap="${esc(p.title)}" aria-label="${esc(t.zoom)}">${img}</button>`:`<a class="cover" href="${u}" tabindex="-1" aria-hidden="true">${img}</a>`;
+ const lab=[`<span>${esc(t.cats[p.cat]||"")}</span>`,p.first?`<span class="fa">${esc(t.fa)}</span>`:"",p.type==="vn"?`<span class="vn">${esc(t.vnl)}</span>`:"",p.type==="chapter"?`<span class="vn">${esc(t.chap)}</span>`:""].join("");
+ const abs=p.abs?`<div class="abs" id="${id}"><p>${esc(p.abs)}</p></div>`:`<div class="abs"><p class="none">${esc(t.noabs)}</p></div>`;
+ return `<article class="card" style="animation-delay:${Math.min(i%12,8)*45}ms">${cv}<div><div class="lab">${lab}</div><h3><a href="${u}">${esc(p.title)}</a></h3><div class="au">${au(p.authors)}</div><div class="ve"><i>${esc(p.venue)}</i>${p.vol?", "+esc(p.vol):""} (${esc(p.year)})${p.cites?` <span class="c">· ${esc(t.cited(p.cites))}</span>`:""}</div>${abs}<div class="acts"><a class="pri" href="${u}">${esc(t.pub)} ↗</a>${p.abs?`<button data-t="${id}" aria-expanded="false" aria-controls="${id}">${esc(t.read)}</button>`:""}${p.doi?`<a href="${u}">DOI: ${esc(p.doi)}</a>`:""}</div></div></article>`;
+}
+function render(){
+ const t=T[L],r=filtered(),bySort=$("#sort").value==="year",v=r.slice(0,shown);let h="",last=null;
+ v.forEach((p,i)=>{if(bySort&&p.year!==last){last=p.year;h+=`<div class="yr">${esc(p.year||"—")}</div>`}h+=card(p,i)});
+ $("#list").innerHTML=h||`<p>${esc(t.none)}</p>`;
+ $("#count").textContent=t.count(v.length,r.length);
+ const left=r.length-v.length,m=$("#more");m.hidden=left<=0;m.textContent=t.more(Math.min(left,12));
+}
+function setCat(c){cat=c;shown=12;document.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-selected",b.dataset.c===c));render()}
+$("#tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b)setCat(b.dataset.c)});
+$("#areas").addEventListener("click",e=>{const b=e.target.closest(".area");if(!b)return;setCat(b.dataset.c);$("#publications").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})});
+$("#list").addEventListener("click",e=>{const c=e.target.closest("button.cover");if(c){$("#lbi").src=c.dataset.img;$("#lbc").textContent=c.dataset.cap;try{$("#lb").showModal()}catch(_){};return}const b=e.target.closest("button[data-t]");if(!b)return;const a=document.getElementById(b.dataset.t),o=a.classList.toggle("open");b.setAttribute("aria-expanded",o);b.textContent=T[L][o?"less":"read"]});
+["q","yr","type","sort"].forEach(id=>$("#"+id).addEventListener("input",()=>{shown=12;render()}));
+$("#more").addEventListener("click",()=>{shown+=12;render()});
+$("#lbx").addEventListener("click",()=>$("#lb").close());$("#lb").addEventListener("click",e=>{if(e.target.id==="lb")$("#lb").close()});
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.l)));
+$("#menu").addEventListener("click",()=>{const o=$("#nav").classList.toggle("open");$("#menu").setAttribute("aria-expanded",o)});
+$("#nav").addEventListener("click",e=>{if(e.target.tagName==="A")$("#nav").classList.remove("open")});
+$("#y").textContent=new Date().getFullYear();
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1,rootMargin:"0px 0px -40px 0px"});
+document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+const links=[...document.querySelectorAll("nav.main a")];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+document.querySelectorAll("section[id]").forEach(s=>spy.observe(s));
+addEventListener("scroll",()=>$("#top").classList.toggle("sh",scrollY>8),{passive:true});
+addEventListener("claude:export",e=>e.detail.setRows("#list",filtered().map(p=>({Title:p.title,Authors:p.authors,Journal:p.venue,Volume:p.vol,Year:p.year,Citations:p.cites,Category:T.en.cats[p.cat],Link:link(p)}))));
+
+let start="en";try{start=localStorage.getItem("lang")||((navigator.language||"").startsWith("vi")?"vi":(navigator.language||"").startsWith("th")?"th":"en")}catch(e){}
+setLang(T[start]?start:"en");
+}
+</script>
+<script>
+{
+const cv=document.getElementById("fx"),ctx=cv.getContext("2d"),hero=document.getElementById("home"),box=document.getElementById("fishbox"),fish=document.getElementById("fish"),vm=null;
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const NS="http://www.w3.org/2000/svg",$f=id=>document.getElementById(id);
+const X0=46,L=420,CY=112;
+const STR=[[-.62,"#2b4c9b",7],[-.34,"#f0d27a",4.5],[-.06,"#1f3f8f",8.5],[.24,"#f0d27a",4.5],[.5,"#2b4c9b",7]];
+const mk=(g,n)=>{for(let i=0;i<n;i++){const p=document.createElementNS(NS,"path");g.appendChild(p)}return[...g.children]};
+const sb=mk($f("fstripes"),STR.length),st=mk($f("ftstripes"),3),sa=mk($f("fastripes"),3);
+STR.forEach((d,i)=>{sb[i].setAttribute("stroke",d[1]);sb[i].setAttribute("stroke-width",d[2])});
+st.forEach(p=>{p.setAttribute("stroke","#2b4c9b");p.setAttribute("stroke-width",5);p.setAttribute("opacity",".75")});
+sa.forEach(p=>{p.setAttribute("stroke","#2b4c9b");p.setAttribute("stroke-width",4);p.setAttribute("opacity",".6")});
+const top=u=>u<.08?40*Math.sqrt(u/.08)*.72+2:u<.45?40*(.74+.26*Math.sin((u-.08)/.37*Math.PI/2)):40-(u-.45)/.55*27;
+const bot=u=>u<.08?44*Math.sqrt(u/.08)*.7+2:u<.55?44*(.72+.28*Math.sin((u-.08)/.47*Math.PI/2)):44-(u-.55)/.45*31;
+
+const STG={en:[["Zygote · 1-cell","0.2 hpf"],["Cleavage · 8-cell","1.25 hpf"],["Blastula","3.3 hpf"],["Gastrula · shield","6 hpf"],["Segmentation · 18 somites","18 hpf"],["Hatching","48–72 hpf"],["Larva","5 dpf"],["Juvenile","30 dpf"],["Adult","3 mpf"]],
+vi:[["Hợp tử · 1 tế bào","0.2 hpf"],["Phân cắt · 8 tế bào","1.25 hpf"],["Phôi nang","3.3 hpf"],["Phôi vị · shield","6 hpf"],["Phân đốt · 18 somite","18 hpf"],["Nở","48–72 hpf"],["Ấu trùng","5 dpf"],["Cá con","30 dpf"],["Cá trưởng thành","3 mpf"]],
+th:[["ไซโกต · 1 เซลล์","0.2 hpf"],["ระยะแบ่งเซลล์ · 8 เซลล์","1.25 hpf"],["บลาสทูลา","3.3 hpf"],["แกสทรูลา · shield","6 hpf"],["ระยะโซไมต์ · 18 ปล้อง","18 hpf"],["ฟักออกจากไข่","48–72 hpf"],["ตัวอ่อน","5 dpf"],["ปลาวัยรุ่น","30 dpf"],["ตัวเต็มวัย","3 mpf"]]};
+const groups=[...document.querySelectorAll(".stg")],track=$f("track");
+groups.forEach((_,i)=>{const d=document.createElement("i");track.appendChild(d)});const dots=[...track.querySelectorAll("i")];
+{const g=$f("blast");let h="";for(let r=0;r<5;r++)for(let k=0;k<=r+2;k++){const n=r+3,x=300+(k-(n-1)/2)*12.5,y=84-r*9+Math.abs(k-(n-1)/2)*3.2;if(Math.hypot(x-300,(y-134)*1)<56+14)h+=`<circle class="cell" cx="${x.toFixed(1)}" cy="${(y+r*0).toFixed(1)}" r="7" style="animation-delay:${(k*.12+r*.2).toFixed(2)}s"/>`}g.innerHTML=h}
+let si=-1,sT=0;const DUR=i=>i===8?7000:2300;
+function setStage(i){si=i;sT=0;groups.forEach((g,k)=>g.classList.toggle("on",k===i));dots.forEach((d,k)=>{d.classList.toggle("done",k<=i);d.classList.toggle("cur",k===i)});
+ $f("prog").style.width=`calc(${i/8*100}% - ${i/8*12}px)`;stageText()}
+function stageText(){}
+new MutationObserver(()=>si>=0&&stageText()).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
+let ph=0,amp=1;
+function spine(u){const a=(1.5+9*u*u)*amp;return CY+a*Math.sin(2*Math.PI*(u*.85)-ph)+3*Math.sin(ph*.23)}
+function slope(u){return (spine(Math.min(1,u+.01))-spine(Math.max(0,u-.01)))/(L*.02)}
+const P=(x,y)=>x.toFixed(1)+" "+y.toFixed(1);
+function line(f,u0,u1){let d="";for(let i=0;i<=24;i++){const u=u0+(u1-u0)*i/24,c=spine(u),h=f<0?top(u):bot(u);d+=(i?"L":"M")+P(X0+u*L,c+f*h)}return d}
+function drawFish(t){ph=t/1000*2*Math.PI*1.15;
+ let up="",dn="";const N=40;
+ for(let i=0;i<=N;i++){const u=i/N,x=X0+u*L,c=spine(u);up+=(i?"L":"M")+P(x,c-top(u));}
+ for(let i=N;i>=0;i--){const u=i/N,x=X0+u*L,c=spine(u);dn+="L"+P(x,c+bot(u));}
+ const snout=`M${P(X0-6,spine(0)+2)}`;const body=up.replace(/^M/,"M")+dn+"Z";
+ ["fbodyp","foutline","fclip","fglow"].forEach(id=>$f(id).setAttribute("d",body));
+ STR.forEach((d,i)=>sb[i].setAttribute("d",line(d[0],.1,1)));
+ // tail: rotates with slope, flexes
+ const tx=X0+L,ty=spine(1),ang=Math.atan(slope(1))*1.8+.18*Math.sin(ph-1.2),fl=.82+.18*Math.cos(ph-1.2);
+ const ca=Math.cos(ang),sa_=Math.sin(ang),T=(dx,dy)=>P(tx+(dx*fl)*ca-dy*sa_,ty+(dx*fl)*sa_+dy*ca);
+ const tail=`M${T(-4,-12)}C${T(30,-24)} ${T(70,-52)} ${T(112,-70)}C${T(98,-30)} ${T(88,-12)} ${T(80,0)}C${T(88,12)} ${T(98,30)} ${T(112,70)}C${T(70,52)} ${T(30,24)} ${T(-4,12)}Z`;
+ $f("ftail").setAttribute("d",tail);$f("ftclip").setAttribute("d",tail);
+ st[0].setAttribute("d",`M${T(0,-6)}L${T(110,-40)}`);st[1].setAttribute("d",`M${T(0,0)}L${T(104,0)}`);st[2].setAttribute("d",`M${T(0,6)}L${T(110,40)}`);
+ // dorsal
+ const du=[.46,.66],dx0=X0+du[0]*L,dx1=X0+du[1]*L,dy0=spine(du[0])-top(du[0])+3,dy1=spine(du[1])-top(du[1])+3,lift=22+5*Math.sin(ph*1.3);
+ $f("fdors").setAttribute("d",`M${P(dx0,dy0)}C${P(dx0+18,dy0-lift-6)} ${P(dx1-20,dy1-lift)} ${P(dx1+8,dy1-lift*.55)}L${P(dx1,dy1)}Z`);
+ // anal
+ const au=[.5,.78],ax0=X0+au[0]*L,ax1=X0+au[1]*L,ay0=spine(au[0])+bot(au[0])-3,ay1=spine(au[1])+bot(au[1])-3,drop=26+5*Math.sin(ph*1.3+1);
+ const anal=`M${P(ax0,ay0)}C${P(ax0+20,ay0+drop+4)} ${P(ax1-30,ay1+drop)} ${P(ax1+10,ay1+drop*.6)}L${P(ax1,ay1)}Z`;
+ $f("fanal").setAttribute("d",anal);$f("faclip").setAttribute("d",anal);
+ sa.forEach((p,i)=>{const k=.25+i*.25;p.setAttribute("d",`M${P(ax0,ay0+drop*k*.9)}L${P(ax1+10,ay1+drop*k*.9)}`)});
+ // pectoral
+ const pu=.19,px=X0+pu*L,py=spine(pu)+bot(pu)*.45,pf=.6+.4*Math.sin(ph*2.2);
+ $f("fpec").setAttribute("d",`M${P(px,py)}C${P(px+12,py+16*pf)} ${P(px+34,py+22*pf)} ${P(px+46,py+14*pf)}C${P(px+30,py+8)} ${P(px+16,py+3)} ${P(px,py)}Z`);
+ // gill + eye
+ const gu=.13,gx=X0+gu*L;$f("fgill").setAttribute("d",`M${P(gx,spine(gu)-top(gu)*.7)}Q${P(gx+9,spine(gu))} ${P(gx,spine(gu)+bot(gu)*.75)}`);
+ $f("feye").setAttribute("transform",`translate(${(X0+.055*L).toFixed(1)} ${(spine(.055)-6).toFixed(1)})`);
+ $f("fishg").setAttribute("transform",`translate(${(6*Math.sin(t/2100)).toFixed(1)} ${(4*Math.sin(t/1700)).toFixed(1)})`);
+}
+
+let W=0,H=0,dpr=1,F={x:0,y:0,rx:0,ry:0},ions=[],bolts=[],rings=[],trace=[],t0=performance.now(),next=900,charge=0,visible=true;
+function size(){dpr=Math.min(2,devicePixelRatio||1);const r=hero.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+ const f=fish.getBoundingClientRect();F.x=f.left-r.left+f.width*.42;F.y=f.top-r.top+f.height*.5;F.rx=f.width*.36;F.ry=f.height*.2;
+ const n=Math.round(Math.min(140,W*H/9000));ions=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3,r:.6+Math.random()*1.8,k:Math.random()<.5}))}
+function bolt(x1,y1,x2,y2,d,out){if(d<=0||Math.hypot(x2-x1,y2-y1)<6){out.push([x1,y1,x2,y2]);return}
+ const mx=(x1+x2)/2+(Math.random()-.5)*Math.hypot(x2-x1,y2-y1)*.38,my=(y1+y2)/2+(Math.random()-.5)*Math.hypot(x2-x1,y2-y1)*.38;
+ bolt(x1,y1,mx,my,d-1,out);bolt(mx,my,x2,y2,d-1,out);
+ if(Math.random()<.18*d){const a=Math.atan2(y2-y1,x2-x1)+(Math.random()-.5)*1.4,L=Math.hypot(x2-x1,y2-y1)*.5;bolt(mx,my,mx+Math.cos(a)*L,my+Math.sin(a)*L,d-2,out)}}
+function discharge(){const n=si===8?3+Math.floor(Math.random()*4):0;
+ for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,sx=F.x+Math.cos(a)*F.rx,sy=F.y+Math.sin(a)*F.ry,L=90+Math.random()*Math.min(260,W*.25),ex=sx+Math.cos(a)*L,ey=sy+Math.sin(a)*L*1.3,seg=[];bolt(sx,sy,ex,ey,6,seg);bolts.push({seg,life:1,w:1+Math.random()*1.6})}
+ rings.push({r:Math.max(F.rx,40)*.6,a:.8});charge=1;box.classList.add("zap");setTimeout(()=>box.classList.remove("zap"),180);
+ ions.forEach(p=>{const dx=F.x-p.x,dy=F.y-p.y,d=Math.hypot(dx,dy)+1;if(d<420){p.vx+=dx/d*(p.k?1.6:-1.2);p.vy+=dy/d*(p.k?1.6:-1.2)}})}
+let last=performance.now(),acc=0;
+function frame(now){const dt=Math.min(50,now-last);last=now;
+ if(!visible){requestAnimationFrame(frame);return}
+ drawFish(now);
+ ctx.clearRect(0,0,W,H);
+ // field lines
+ ctx.lineWidth=1;for(let i=1;i<=4;i++){ctx.strokeStyle=`rgba(243,221,159,${.05+.06*charge})`;ctx.beginPath();ctx.ellipse(F.x,F.y,F.rx*(1+i*.45)+Math.sin(now/700+i)*6,F.ry*(1+i*.9)+Math.cos(now/800+i)*4,0,0,Math.PI*2);ctx.stroke()}
+ // ions
+ for(const p of ions){p.x+=p.vx*dt*.06;p.y+=p.vy*dt*.06;p.vx*=.985;p.vy*=.985;p.vx+=(Math.random()-.5)*.02;p.vy+=(Math.random()-.5)*.02;
+  if(p.x<0)p.x=W;if(p.x>W)p.x=0;if(p.y<0)p.y=H;if(p.y>H)p.y=0;
+  ctx.fillStyle=p.k?`rgba(255,226,140,${.35+.5*charge})`:`rgba(210,220,235,${.25+.4*charge})`;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,7);ctx.fill()}
+ // rings
+ for(const r of rings){r.r+=dt*.35;r.a-=dt*.0012;ctx.strokeStyle=`rgba(255,233,168,${Math.max(0,r.a)})`;ctx.lineWidth=2;ctx.beginPath();ctx.ellipse(F.x,F.y,r.r*1.6,r.r*.7,0,0,7);ctx.stroke()}
+ rings=rings.filter(r=>r.a>0);
+ // bolts
+ ctx.globalCompositeOperation="lighter";
+ for(const b of bolts){const fl=b.life*(Math.random()<.25?.35:1);
+  ctx.shadowColor="rgba(255,210,100,.9)";ctx.shadowBlur=18;ctx.strokeStyle=`rgba(255,205,90,${fl*.8})`;ctx.lineWidth=b.w*3;ctx.beginPath();for(const[a,c,d,e]of b.seg){ctx.moveTo(a,c);ctx.lineTo(d,e)}ctx.stroke();
+  ctx.shadowBlur=0;ctx.strokeStyle=`rgba(255,255,240,${fl})`;ctx.lineWidth=b.w;ctx.stroke();b.life-=dt*.0042}
+ ctx.globalCompositeOperation="source-over";bolts=bolts.filter(b=>b.life>0);
+ // glow core
+ if(charge>.01){const g=ctx.createRadialGradient(F.x,F.y,0,F.x,F.y,F.rx*1.4);g.addColorStop(0,`rgba(255,225,130,${.35*charge})`);g.addColorStop(1,"rgba(255,225,130,0)");ctx.fillStyle=g;ctx.fillRect(F.x-F.rx*1.5,F.y-F.rx*1.5,F.rx*3,F.rx*3)}
+ // oscilloscope
+ const base=(hero.querySelector(".stats").offsetTop||H)-30;trace.push(charge);if(trace.length>W/2)trace.shift();
+ ctx.strokeStyle="rgba(255,233,168,.75)";ctx.lineWidth=1.6;ctx.shadowColor="rgba(255,210,100,.8)";ctx.shadowBlur=8;ctx.beginPath();
+ for(let i=0;i<trace.length;i++){const x=W-(trace.length-i)*2,v=trace[i],h=v>.86?62:v>.55?(v-.55)/.31*62:v>.2?-14*(1-Math.abs(v-.37)/.18):0,y=base-h;i?ctx.lineTo(x,y):ctx.moveTo(x,y)}ctx.stroke();ctx.shadowBlur=0;
+ charge*=Math.pow(.993,dt);
+ sT+=dt;if(sT>DUR(si))setStage((si+1)%9);
+ next-=dt;if(next<=0){discharge();next=si===8?700+Math.random()*1300:1100+Math.random()*600}
+ requestAnimationFrame(frame)}
+setStage(still?8:0);drawFish(0);size();addEventListener("resize",size);
+new IntersectionObserver(e=>visible=e[0].isIntersecting).observe(hero);
+if(still){discharge();frame(performance.now()+16);visible=false}else requestAnimationFrame(frame);
+setTimeout(size,800);document.fonts&&document.fonts.ready.then(size);
+}
+</script>
+</body>
+</html>
