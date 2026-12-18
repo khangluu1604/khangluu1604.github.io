@@ -237,7 +237,7 @@ window.PUBS = [
  },
  {
   "title": "Optimization of auxin and cytokinin concentrations for callus formation, total volatile extractables, total phenolic, and flavonoid contents in Orthosiphon aristatus leaves using response surface methodology",
-  "authors": "Luong Thi Le Tho, Luu Tang Phuc Khang",
+  "authors": "Luong Thi Le Tho, Le Dang Minh Tuan, Do Thi Tuyet Hoa, Luu Tang Phuc Khang",
   "venue": "South African Journal of Botany",
   "vol": "189, 160-173",
   "year": 2026,
@@ -592,7 +592,7 @@ window.PUBS = [
  },
  {
   "title": "Coencapsulation of multistrain Bacillus spores with alginate and Gracilaria polysaccharide enhances stability, egg production, and gut health in laying hens",
-  "authors": "Waraphorn Sihamok, Orathai Dangsawat, Apinan Nuisiri, Jessada Rattanawut, Rapeewan Sowanpreecha, U. Pastsart, C. Chotimarkorn, Papungkorn Sangsawad, Luu Tang Phuc Khang, O. Srinual, Nguyen Vu Linh, Patima Permpoonpattana",
+  "authors": "Waraphorn Sihamok, Orathai Dangsawat, Apinan Nuisiri, Jessada Rattanawut, Rapeewan Sowanpreecha, Umaporn Pastsart, Chatchawan Chotimarkorn, Papungkorn Sangsawad, Luu Tang Phuc Khang, Orranee Srinual, Nguyen Vu Linh, Patima Permpoonpattana",
   "venue": "International Journal of Microbiology",
   "vol": "2026, 8530924",
   "year": 2026,
@@ -606,7 +606,7 @@ window.PUBS = [
  },
  {
   "title": "Bacillus aryabhattai CKNJh11 as a promising probiotic improves growth performance and egg quality in laying hens",
-  "authors": "Orathai Dangsawat, Jessada Rattanawut, Theera Srisawat, Rapeewan Sowanpreecha, Luu Tang Phuc Khang, O. Srinual, Nguyen Dinh-Hung, Kim Do-Hyung, N. Nurul Husna, Sefti Heza Dwinanti, Nguyen Vu Linh, Patima Permpoonpattana",
+  "authors": "Orathai Dangsawat, Jessada Rattanawut, Theera Srisawat, Rapeewan Sowanpreecha, Luu Tang Phuc Khang, Orranee Srinual, Nguyen Dinh-Hung, Kim Do-Hyung, Nyayu Nurul Husna, Sefti Heza Dwinanti, Nguyen Vu Linh, Patima Permpoonpattana",
   "venue": "Scientific Reports",
   "vol": "15 (1), 13659",
   "year": 2025,
@@ -620,7 +620,7 @@ window.PUBS = [
  },
  {
   "title": "Assessing air pollution and seasonal variations in Dong Nai Province, Vietnam: A geospatial analysis of key air quality parameters (2022–2023)",
-  "authors": "Nguyen Xuan Tong, T.T. Le, Nguyen Kim Hoa, T.T.T. Nguyen, Luu Tang Phuc Khang",
+  "authors": "Nguyen Xuan Tong, Le Thi Tuyen, Nguyen Kim Hoa, Nguyen Thi Thanh Thao, Luu Tang Phuc Khang",
   "venue": "Urban Climate",
   "vol": "61, 102475",
   "year": 2025,
